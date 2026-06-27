@@ -1,0 +1,16 @@
+# Terraform state — may contain sensitive resource attributes, never commit
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+
+# Local Terraform cache and provider binaries (lock file IS committed for reproducible installs)
+.terraform/
+
+# Secrets — never set admin_password in tfvars; passed via TF_VAR_admin_password
+*.auto.tfvars
+override.tf
+override.tf.json
+
+# Local dev tooling, not infra code
+.claude/
